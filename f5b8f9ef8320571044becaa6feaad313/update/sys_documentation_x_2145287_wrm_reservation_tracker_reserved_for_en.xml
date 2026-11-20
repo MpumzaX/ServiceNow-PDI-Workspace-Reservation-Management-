@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="reserved_for" label="Reserved for" language="en" table="x_2145287_wrm_reservation_tracker">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>reserved_for</element>
+            <help/>
+            <hint/>
+            <label>Reserved for</label>
+            <language>en</language>
+            <name>x_2145287_wrm_reservation_tracker</name>
+            <plural>Reserved for</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-20 14:32:06</sys_created_on>
+            <sys_id>5cef1ee383a4571044becaa6feaad338</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Reserved for</sys_name>
+            <sys_package display_value="Workspace Reservation Management" source="x_2145287_wrm">f5b8f9ef8320571044becaa6feaad313</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Workspace Reservation Management">f5b8f9ef8320571044becaa6feaad313</sys_scope>
+            <sys_update_name>sys_documentation_x_2145287_wrm_reservation_tracker_reserved_for_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-20 14:32:06</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
