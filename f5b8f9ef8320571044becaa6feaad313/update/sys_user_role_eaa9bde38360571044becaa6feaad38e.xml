@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Submits reservation requests</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>SX6DwB9oKE9YNvJgMVJ0hbVvONDtNjBjO4dp7IFS/qI=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_2145287_wrm.wrm_user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>wrm_user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 11:47:55</sys_created_on>
+        <sys_id>eaa9bde38360571044becaa6feaad38e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_2145287_wrm.wrm_user</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_2145287_wrm">f5b8f9ef8320571044becaa6feaad313</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">f5b8f9ef8320571044becaa6feaad313</sys_scope>
+        <sys_update_name>sys_user_role_eaa9bde38360571044becaa6feaad38e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 11:49:26</sys_updated_on>
+    </sys_user_role>
+</record_update>
