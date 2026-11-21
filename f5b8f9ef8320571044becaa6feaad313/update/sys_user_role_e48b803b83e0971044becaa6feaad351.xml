@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description/>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>K0X+xJrznuxwa/5Ka2EtZ0grn3KDijTdAlHEcVUtgsY=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_2145287_wrm.workspace_maintenance_user</name>

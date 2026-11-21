@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>Processes reservations</description>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>gUmAmORIqx6lI4TYz2s81S2kQ835NPKqEt1UUINNzko=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_2145287_wrm.wrm_agent</name>
