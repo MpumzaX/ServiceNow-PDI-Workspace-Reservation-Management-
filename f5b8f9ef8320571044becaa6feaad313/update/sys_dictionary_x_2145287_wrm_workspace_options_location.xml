@@ -21,7 +21,7 @@
         <delete_roles/>
         <dependent/>
         <dependent_on_field/>
-        <display>true</display>
+        <display>false</display>
         <dynamic_creation>false</dynamic_creation>
         <dynamic_creation_script/>
         <dynamic_default_value/>
@@ -60,7 +60,7 @@
         <sys_scope display_value="Workspace Reservation Management">f5b8f9ef8320571044becaa6feaad313</sys_scope>
         <sys_update_name>sys_dictionary_x_2145287_wrm_workspace_options_location</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-20 12:47:58</sys_updated_on>
+        <sys_updated_on>2026-12-08 09:26:40</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
