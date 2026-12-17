@@ -48,7 +48,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-20 13:43:42</sys_created_on>
-        <sys_id>17c4562f8324571044becaa6feaad36c</sys_id>
         <sys_name>Workspace Type</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_2145287_wrm">f5b8f9ef8320571044becaa6feaad313</sys_package>
         <sys_policy/>

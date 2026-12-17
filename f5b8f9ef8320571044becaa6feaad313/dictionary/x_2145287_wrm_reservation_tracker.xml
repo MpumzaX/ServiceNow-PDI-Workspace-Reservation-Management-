@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="a2fb1aeb8364571044becaa6feaad36e" extends="task" label="Reservation Tracker" max_length="40" name="x_2145287_wrm_reservation_tracker" type="collection">
+        <element label="Request number" max_length="32" name="request_number" reference="sc_req_item" type="reference"/>
+        <element label="Reserved for" max_length="32" name="reserved_for" reference="sys_user" type="reference"/>
+        <element label="Workspace" max_length="32" name="workspace" reference="x_2145287_wrm_workspace_options" type="reference"/>
+        <element display="true" label="Additional notes" max_length="1000" name="additional_notes" type="string"/>
+        <element choice="3" default="pending_check_in" label="Reservation status" max_length="40" name="reservation_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Checked-in" value="checked_in"/>
+                <element inactive_on_update="false" label="Checked-out" value="checked_out"/>
+                <element inactive_on_update="false" label="Pending check-in" value="pending_check_in"/>
+                <element inactive_on_update="false" label="No-show" value="no_show"/>
+                <element inactive_on_update="false" label="Cancelled" value="cancelled"/>
+            </choice>
+        </element>
+    </element>
+</database>

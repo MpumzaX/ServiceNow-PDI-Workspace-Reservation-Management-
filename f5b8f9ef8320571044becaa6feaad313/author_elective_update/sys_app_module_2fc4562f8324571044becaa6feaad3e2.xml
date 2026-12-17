@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="System Import Sets">import_sets</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Workspace Options Import</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_2145287_wrm_workspace_options_import</name>
+        <order>1100</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 13:43:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2fc4562f8324571044becaa6feaad3e2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace Options Import</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Workspace Reservation Management" source="x_2145287_wrm">f5b8f9ef8320571044becaa6feaad313</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">f5b8f9ef8320571044becaa6feaad313</sys_scope>
+        <sys_update_name>sys_app_module_2fc4562f8324571044becaa6feaad3e2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 13:43:43</sys_updated_on>
+        <timeline_page/>
+        <title>Workspace Options Import</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Workspace Reservation Management">f5b8f9ef8320571044becaa6feaad313</application>
+        <file_path/>
+        <instance_id>da833444eb618f5c3a48f459bad0cdc5</instance_id>
+        <instance_name>dev404860</instance_name>
+        <name>sys_app_module_2fc4562f8324571044becaa6feaad3e2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="System Import Sets">import_sets</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>Workspace Options Import</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_2145287_wrm_workspace_options_import</name><order>1100</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-20 13:43:43</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2fc4562f8324571044becaa6feaad3e2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Workspace Options Import</sys_name><sys_overrides/><sys_package display_value="Workspace Reservation Management" source="x_2145287_wrm">f5b8f9ef8320571044becaa6feaad313</sys_package><sys_policy/><sys_scope display_value="Workspace Reservation Management">f5b8f9ef8320571044becaa6feaad313</sys_scope><sys_update_name>sys_app_module_2fc4562f8324571044becaa6feaad3e2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-20 13:43:43</sys_updated_on><timeline_page/><title>Workspace Options Import</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>993040893</payload_hash>
+        <record_name>Workspace Options Import</record_name>
+        <reverted_from/>
+        <source>c02e82ef83e0571044becaa6feaad3a3</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 13:43:43</sys_created_on>
+        <sys_id>ebc4562f8324571044becaa6feaad3e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a1f932df560000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 13:43:43</sys_updated_on>
+        <type>Module</type>
+        <update_guid>abc4562fed2457108be28073949e6ae5</update_guid>
+        <update_guid_history>abc4562fed2457108be28073949e6ae5:993040893</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Workspace Options Import">2e33648d83c5935044becaa6feaad34c</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 07:34:04</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>007b62328d4b4cc180199330ebf3d4c9</sys_id>
+        <sys_metadata>2fc4562f8324571044becaa6feaad3e2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace Options Import</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_2145287_wrm">f5b8f9ef8320571044becaa6feaad313</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">f5b8f9ef8320571044becaa6feaad313</sys_scope>
+        <sys_scope_delete display_value="">3c552475c070431fa73f26598b2893d9</sys_scope_delete>
+        <sys_update_name>sys_app_module_2fc4562f8324571044becaa6feaad3e2</sys_update_name>
+        <sys_update_version display_value="sys_app_module_2fc4562f8324571044becaa6feaad3e2">ebc4562f8324571044becaa6feaad3e6</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 07:34:04</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

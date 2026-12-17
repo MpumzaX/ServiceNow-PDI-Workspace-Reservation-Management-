@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-11-20 12:22:09</sys_created_on>
-            <sys_id>b422066783a0571044becaa6feaad3d8</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>status</sys_name>
             <sys_package display_value="Workspace Reservation Management" source="x_2145287_wrm">f5b8f9ef8320571044becaa6feaad313</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2026-11-20 12:22:08</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>f012066783a0571044becaa6feaad3d2</sys_id>
             <sys_mod_count>1</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-20 12:23:55</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2026-11-20 12:22:46</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>76328a6783a0571044becaa6feaad314</sys_id>
             <sys_mod_count>1</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-20 12:25:09</sys_updated_on>
@@ -70,7 +67,6 @@
             <sys_created_on>2026-11-20 12:22:19</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>f422866783a0571044becaa6feaad38e</sys_id>
             <sys_mod_count>1</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-20 12:24:51</sys_updated_on>
@@ -90,7 +86,6 @@
             <sys_created_on>2026-11-20 12:22:33</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>932246e383a0571044becaa6feaad345</sys_id>
             <sys_mod_count>1</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-20 12:24:11</sys_updated_on>
